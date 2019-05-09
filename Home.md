@@ -3,21 +3,27 @@
 
 ### Program Details:
 Name: CV-TREE / Bioinformatics - Genome similarity using Frequency Vectors (C++)
+
 Language: C++ 
+
 Development Framework: Microsoft Visual Studio Community 2017
+
 Original Source Code: Example Applications to Parallelize: 
 Bioinformatics - Genome similarity using Frequency Vectors (C++) / cvtree  
+
 Brief Description: CV-Tree is an application made for Mac OS X, Linux and 
 Windows (C++) and works by comparing 6-mers. A k-mer is all the substrings in a text that contains 6 characters. In this case, these 6-mers are small subsequences from a gene. This data will be processed to decide which bacterias that are most closely related.
+
 Development Machine Specifications:
-	Processor: Intel Core i7-6700
-	Number of Cores: 4 cores
-	Threads: 8
-	Socket: FCLGA1151
-	Cache: 8MB
-	Clock Speed: 3.40 GHz
-	Hyper-Threading: Yes
-	Memory: 16GB
+- Processor: Intel Core i7-6700
+- Number of Cores: 4 cores
+- Threads: 8
+- Socket: FCLGA1151
+- Cache: 8MB
+- Clock Speed: 3.40 GHz
+- Hyper-Threading: Yes
+- Memory: 16GB
+
 ### Screenshots:
 Coming soon...
 
@@ -67,7 +73,8 @@ The function returns a value that is calculated in 3 steps. These steps are run 
 Both of the vector_len will also increment with (t1*t1) or (t2*t2) depending on how many k-mers exist.
 It will now return the correlation divided by (sqrt(vector_len1) * sqrt(vector_len2). 
 
-##Description of compilers, software, tools and techniques used in the app:
+## Description of compilers, software, tools and techniques used in the app:
+
 All of the code was compiled using Visual Studio 2017. I also used the built-in compiler to profile the CPU and memory consumption of the application. I used the instrumental profiler along with the CPU profiler to detect the runtime and CPU processing power.
 To ensure that the program worked after every change I made, I saved the original output of the program to a txt file. I then saved every new output into another file that was compared to the original output after runtime. This was done by adding the command system(String) where string was the CMD FC (file compare) command.
 The timing of the runtime was done through the application itself. In the main method I added a timer that checked the current time before and after all of the functions had been processed. I then calculated the time in seconds and printed it out to the console. 
